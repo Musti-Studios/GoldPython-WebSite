@@ -1,0 +1,76 @@
+============================================================
+                 GOLDPYTHON 2025 LİSANS SÖZLEŞMESİ
+                      Sürüm 1.0 – Musti Studios
+============================================================
+
+Telif Hakkı (C) 2025 Musti Studios. Tüm hakları saklıdır.
+
+Bu yazılım “GoldPython” ve ilişkili tüm bileşenler Musti Studios’a aittir.
+Kullanıcı bu lisans koşullarını kabul etmeden yazılımı kullanamaz.
+
+------------------------------------------------------------
+1. TANIMLAR
+------------------------------------------------------------
+"Yazılım": GoldPython derleyicisi, çalıştırıcısı, araçları, dokümantasyonu
+ve bunlarla ilişkili tüm dosyaları kapsar.
+
+"Lisans Sahibi": Bu yazılımı kullanan birey veya kuruluş.
+
+"Musti Studios": GoldPython’un telif hakkı ve marka sahibidir.
+
+------------------------------------------------------------
+2. KULLANIM KOŞULLARI
+------------------------------------------------------------
+- Yazılım kişisel ve eğitim amaçlı projelerde ücretsiz olarak kullanılabilir.
+- Ticari veya kapalı kaynak projelerde kullanım için Musti Studios’tan
+  yazılı izin alınması zorunludur.
+- Yazılımın kaynak kodu veya derlenmiş hali değiştirilemez, satılamaz,
+  yeniden markalanamaz veya yeniden dağıtılamaz.
+- “GoldPython” adı Musti Studios’un tescilli markasıdır.
+
+------------------------------------------------------------
+3. DAĞITIM
+------------------------------------------------------------
+- Yazılım yalnızca orijinal biçimiyle ve Musti Studios tarafından
+  sağlanan kaynaklardan dağıtılabilir.
+- Üçüncü taraflar, GoldPython’u değiştirilmiş biçimde dağıtamaz.
+- Orijinal yükleyici dosya (GoldPython-Installer-1.0.exe) dışındaki
+  versiyonlar resmî kabul edilmez.
+
+------------------------------------------------------------
+4. DEĞİŞİKLİK VE TÜREV ESERLER
+------------------------------------------------------------
+- Yazılım üzerinde yapılan değişiklikler yalnızca kişisel kullanım içindir.
+- Musti Studios’un yazılı izni olmadan türev yazılımlar
+  veya diller geliştirilemez.
+- Değiştirilmiş sürümler “GoldPython” adıyla yayımlanamaz.
+
+------------------------------------------------------------
+5. GARANTİ VE SORUMLULUK
+------------------------------------------------------------
+Yazılım “OLDUĞU GİBİ” sağlanır.
+Musti Studios, yazılımın kullanımı sonucunda ortaya çıkabilecek
+herhangi bir zarardan, veri kaybından veya doğrudan/dolaylı
+hasarlardan sorumlu değildir.
+
+Kullanıcı yazılımı kendi sorumluluğunda kullanmayı kabul eder.
+
+------------------------------------------------------------
+6. GÜNCELLEMELER
+------------------------------------------------------------
+Musti Studios, GoldPython’un ilerleyen sürümlerinde bu lisans koşullarını
+değiştirme hakkını saklı tutar.
+Yeni sürümleri kullanan kullanıcılar, güncel lisans koşullarını
+kabul etmiş sayılır.
+
+------------------------------------------------------------
+7. İLETİŞİM
+------------------------------------------------------------
+Musti Studios
+E-posta: support@mustistudios.dev
+Web: www.mustistudios.dev
+
+============================================================
+BU YAZILIMI KULLANMAK, BU LİSANS KOŞULLARININ TAMAMINI
+OKUYUP KABUL ETTİĞİNİZ ANLAMINA GELİR.
+============================================================
